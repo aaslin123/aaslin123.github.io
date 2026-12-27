@@ -1,334 +1,451 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Aaslin | Cyber Security Student</title>
+  <title>Aaslin | Cyber Security</title>
 
-    <meta name="description" content="Aaslin is a Cyber Security student at Sri Ramakrishna College of Engineering, Perambalur, from Paramakudi, Tamil Nadu.">
+  <meta name="description" content="Aaslin is a Cyber Security student from Tamil Nadu, interested in ethical hacking, Python, Linux and web security.">
 
-    <meta name="robots" content="index, follow">
+  <meta name="author" content="Aaslin">
+  <meta name="theme-color" content="#0b1120">
 
-    <link rel="canonical" href="https://aaslin123.github.io/">
+  <!-- Website Logo -->
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
 
-    <meta property="og:title" content="Aaslin | Cyber Security Student">
-    <meta property="og:description" content="Learn. Build. Secure. Follow my technology journey.">
-    <meta property="og:url" content="https://aaslin123.github.io/">
-    <meta property="og:type" content="website">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-    <style>
-        * {
-            box-sizing: border-box;
-        }
+    html {
+      scroll-behavior: smooth;
+    }
 
-        html {
-            scroll-behavior: smooth;
-        }
+    body {
+      background: #0b1120;
+      color: #ffffff;
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+    }
 
-        body {
-            margin: 0;
-            background: #0a101d;
-            color: #edf4ff;
-            font: 17px system-ui;
-            line-height: 1.65;
-        }
+    a {
+      text-decoration: none;
+    }
 
-        main {
-            max-width: 850px;
-            margin: auto;
-            padding: 24px;
-        }
+    .container {
+      width: 90%;
+      max-width: 1050px;
+      margin: auto;
+    }
 
-        nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 15px;
-        }
+    /* NAVIGATION */
 
-        nav a {
-            margin-right: 16px;
-        }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 0;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
 
-        a {
-            color: #65e7c3;
-        }
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      color: #00ffc3;
+    }
 
-        section {
-            padding: 45px 0;
-            border-bottom: 1px solid #253247;
-        }
+    nav .links a {
+      color: #ffffff;
+      margin-left: 18px;
+      font-size: 14px;
+      transition: 0.3s;
+    }
 
-        h1 {
-            font-size: clamp(45px, 9vw, 78px);
-            line-height: 1.1;
-            margin: 12px 0;
-        }
+    nav .links a:hover {
+      color: #00ffc3;
+    }
 
-        h2 {
-            font-size: 30px;
-        }
+    /* HERO */
 
-        p {
-            color: #b6c5db;
-        }
+    .hero {
+      text-align: center;
+      padding: 65px 10px;
+    }
 
-        .tag {
-            color: #65e7c3;
-            letter-spacing: 3px;
-        }
+    .profile {
+      width: 145px;
+      height: 145px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #00ffc3;
+      margin-bottom: 20px;
+    }
 
-        .button {
-            display: inline-block;
-            background: #65e7c3;
-            color: #0a101d;
-            padding: 10px 22px;
-            border-radius: 8px;
-            text-decoration: none;
-            font-weight: bold;
-        }
+    .tag {
+      color: #00ffc3;
+      letter-spacing: 2px;
+      font-size: 13px;
+      margin-bottom: 10px;
+    }
 
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(
-                auto-fit,
-                minmax(170px, 1fr)
-            );
-            gap: 12px;
-        }
+    h1 {
+      font-size: 46px;
+      margin-bottom: 8px;
+    }
 
-        .card {
-            background: #131e30;
-            border: 1px solid #253247;
-            padding: 18px;
-            border-radius: 12px;
-        }
+    .highlight {
+      color: #00ffc3;
+    }
 
-        .card h3 {
-            margin: 0;
-            color: #65e7c3;
-        }
+    .subtitle {
+      color: #aab4c5;
+      font-size: 17px;
+    }
 
-        .social-links {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-        }
+    .hero-buttons {
+      margin-top: 25px;
+    }
 
-        .social {
-            display: inline-block;
-            padding: 10px 20px;
-            border-radius: 8px;
-            color: white;
-            text-decoration: none;
-            font-weight: bold;
-            transition: 0.3s;
-        }
+    .btn {
+      display: inline-block;
+      padding: 11px 23px;
+      margin: 5px;
+      border-radius: 7px;
+      background: #00ffc3;
+      color: #0b1120;
+      font-weight: bold;
+      transition: 0.3s;
+    }
 
-        .social:hover {
-            transform: translateY(-3px);
-            opacity: 0.85;
-        }
+    .btn:hover {
+      transform: translateY(-3px);
+    }
 
-        .github {
-            background: #24292f;
-        }
+    .outline {
+      background: transparent;
+      border: 1px solid #00ffc3;
+      color: #00ffc3;
+    }
 
-        .instagram {
-            background: #d62976;
-        }
+    /* SECTIONS */
 
-        .linkedin {
-            background: #0a66c2;
-        }
+    section {
+      padding: 35px 0;
+    }
 
-        footer {
-            padding: 30px 0;
-            color: #b6c5db;
-        }
+    .section-title {
+      color: #00ffc3;
+      font-size: 25px;
+      margin-bottom: 18px;
+    }
 
-        @media (max-width: 600px) {
-            main {
-                padding: 18px;
-            }
+    .card {
+      background: #151e30;
+      border: 1px solid #26344a;
+      border-radius: 13px;
+      padding: 25px;
+    }
 
-            nav a {
-                margin-right: 10px;
-                font-size: 14px;
-            }
-        }
-    </style>
+    .card p {
+      color: #c5cede;
+    }
+
+    /* SKILLS */
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .skill {
+      background: #202d42;
+      color: #00ffc3;
+      padding: 9px 17px;
+      border-radius: 20px;
+      font-size: 14px;
+    }
+
+    /* JOURNEY */
+
+    .journey-item {
+      border-left: 2px solid #00ffc3;
+      padding-left: 18px;
+      margin-bottom: 23px;
+    }
+
+    .journey-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .journey-item h3 {
+      font-size: 17px;
+    }
+
+    .journey-item p {
+      color: #aab4c5;
+      font-size: 14px;
+    }
+
+    /* SOCIAL LINKS */
+
+    .social-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .social-links a {
+      flex: 1;
+      min-width: 120px;
+      text-align: center;
+      background: #202d42;
+      padding: 12px;
+      border-radius: 8px;
+      color: white;
+      transition: 0.3s;
+    }
+
+    .social-links a:hover {
+      background: #00ffc3;
+      color: #0b1120;
+    }
+
+    /* FOOTER */
+
+    footer {
+      text-align: center;
+      padding: 35px 10px;
+      color: #aab4c5;
+      font-size: 13px;
+      border-top: 1px solid #26344a;
+      margin-top: 35px;
+    }
+
+    footer .quote {
+      color: #00ffc3;
+      font-size: 16px;
+      margin-bottom: 8px;
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 35px;
+      }
+
+      nav {
+        justify-content: center;
+      }
+
+      nav .links {
+        text-align: center;
+      }
+
+      nav .links a {
+        margin: 0 7px;
+      }
+
+      .hero {
+        padding: 45px 5px;
+      }
+
+      .card {
+        padding: 19px;
+      }
+    }
+  </style>
 </head>
 
 <body>
-<main>
+
+  <div class="container">
+
+    <!-- NAVIGATION -->
 
     <nav>
-        <strong>
-            AASLIN<span style="color:#65e7c3">.</span>
-        </strong>
+      <a href="#" class="logo">A.</a>
 
-        <div>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#journey">Journey</a>
-            <a href="#contact">Contact</a>
-        </div>
+      <div class="links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+      </div>
     </nav>
 
-    <section>
-        <div class="tag">
-            LEARN • BUILD • SECURE
-        </div>
+    <!-- HERO SECTION -->
 
-        <h1>Hi, I'm Aaslin.</h1>
+    <header class="hero">
 
-        <p>
-            Cyber Security Student | Exploring the
-            digital world, one step at a time.
-        </p>
+      <img
+        src="/favicon.png"
+        alt="Aaslin"
+        class="profile"
+        width="145"
+        height="145"
+      >
 
-        <a class="button" href="#about">
-            Explore My Journey
-        </a>
-    </section>
+      <p class="tag">WELCOME TO MY PORTFOLIO</p>
+
+      <h1>Hi, I'm <span class="highlight">Aaslin</span></h1>
+
+      <p class="subtitle">
+        Cyber Security Student | Technology Enthusiast
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#about" class="btn">Explore More</a>
+        <a href="#contact" class="btn outline">Connect With Me</a>
+      </div>
+
+    </header>
+
+    <!-- ABOUT -->
 
     <section id="about">
-        <h2>About Me</h2>
+
+      <h2 class="section-title">01. About Me</h2>
+
+      <div class="card">
 
         <p>
-            I'm Aaslin, a Cyber Security student from
-            Paramakudi, Tamil Nadu, India. I'm currently
-            pursuing Cyber Security at Sri Ramakrishna
-            College of Engineering, Perambalur.
-
-            I'm passionate about technology, programming,
-            Linux, networking and digital security.
-            My goal is to become a Cyber Security
-            Professional.
+          Hello! I'm Aaslin, a Cyber Security student at
+          Sri Ramakrishna College of Engineering, Perambalur.
         </p>
 
-        <div class="grid">
+        <p style="margin-top:12px">
+          I'm interested in Cyber Security, Ethical Hacking,
+          Programming, Linux and Networking.
+          My goal is to develop practical skills and build
+          a career in the Cyber Security field.
+        </p>
 
-            <div class="card">
-                <h3>College</h3>
-                <p>
-                    Sri Ramakrishna College of Engineering,
-                    Perambalur
-                </p>
-            </div>
+        <p style="margin-top:12px">
+          📍 Paramakudi, Tamil Nadu, India.
+        </p>
 
-            <div class="card">
-                <h3>Native Place</h3>
-                <p>Paramakudi, Tamil Nadu – 623707</p>
-            </div>
+      </div>
 
-            <div class="card">
-                <h3>Course</h3>
-                <p>Cyber Security</p>
-            </div>
-
-            <div class="card">
-                <h3>Career Goal</h3>
-                <p>Cyber Security Professional</p>
-            </div>
-
-        </div>
     </section>
+
+    <!-- SKILLS -->
 
     <section id="skills">
-        <h2>What I'm Learning</h2>
 
-        <div class="grid">
+      <h2 class="section-title">02. Skills & Interests</h2>
 
-            <div class="card">
-                <h3>Python</h3>
-                <p>
-                    Programming fundamentals and
-                    problem-solving.
-                </p>
-            </div>
+      <div class="card skills">
 
-            <div class="card">
-                <h3>Linux</h3>
-                <p>
-                    Command-line basics and
-                    operating systems.
-                </p>
-            </div>
+        <span class="skill">Cyber Security</span>
+        <span class="skill">Python</span>
+        <span class="skill">Linux</span>
+        <span class="skill">Networking</span>
+        <span class="skill">HTML</span>
+        <span class="skill">Ethical Hacking</span>
+        <span class="skill">GitHub</span>
+        <span class="skill">Web Security</span>
 
-            <div class="card">
-                <h3>Networking</h3>
-                <p>
-                    How computers communicate
-                    and connect.
-                </p>
-            </div>
+      </div>
 
-            <div class="card">
-                <h3>Cyber Security</h3>
-                <p>
-                    Security fundamentals and
-                    safe online practices.
-                </p>
-            </div>
-
-        </div>
     </section>
+
+    <!-- JOURNEY -->
 
     <section id="journey">
-        <h2>My Journey</h2>
 
-        <p>
-            I'm at the beginning of my technology
-            journey, focusing on learning consistently,
-            developing practical skills and documenting
-            my progress.
+      <h2 class="section-title">03. My Journey</h2>
 
-            More projects and updates will be added
-            as I build them.
-        </p>
+      <div class="card">
+
+        <div class="journey-item">
+          <h3>Cyber Security Student</h3>
+          <p>
+            Learning computer science and Cyber Security fundamentals.
+          </p>
+        </div>
+
+        <div class="journey-item">
+          <h3>Programming & Technology</h3>
+          <p>
+            Exploring Python, Linux, Networking and Web Development.
+          </p>
+        </div>
+
+        <div class="journey-item">
+          <h3>Future Goal</h3>
+          <p>
+            Becoming a skilled Cyber Security professional.
+          </p>
+        </div>
+
+      </div>
+
     </section>
 
-    <section id="contact">
-        <h2>Connect With Me</h2>
+    <!-- CONTACT -->
 
-        <p>
-            Follow my learning journey and explore my work.
-        </p>
+    <section id="contact">
+
+      <h2 class="section-title">04. Connect With Me</h2>
+
+      <div class="card">
 
         <div class="social-links">
 
-            <a class="social github"
-               href="https://github.com/aaslin123"
-               target="_blank"
-               rel="noopener noreferrer me">
-                GitHub
-            </a>
+          <a
+            href="https://github.com/aaslin123"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
 
-            <a class="social instagram"
-               href="https://www.instagram.com/cyber._.18/"
-               target="_blank"
-               rel="noopener noreferrer me">
-                Instagram
-            </a>
+          <a
+            href="https://www.instagram.com/cyber._.18/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Instagram
+          </a>
 
-            <a class="social linkedin"
-               href="https://www.linkedin.com/in/aaslin-j-3b42b1400"
-               target="_blank"
-               rel="noopener noreferrer me">
-                LinkedIn
-            </a>
+          <a
+            href="https://www.linkedin.com/in/aaslin-j-3b42b1400"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn
+          </a>
 
         </div>
+
+      </div>
+
     </section>
 
+    <!-- FOOTER -->
+
     <footer>
-        © 2026 Aaslin · Learn. Build. Secure.
+
+      <p class="quote">
+        One day, my name will make history.
+      </p>
+
+      <p>© 2026 Aaslin. All Rights Reserved.</p>
+
+      <p>Built with passion and curiosity.</p>
+
     </footer>
 
-</main>
+  </div>
+
 </body>
 </html>
